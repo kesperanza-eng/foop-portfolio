@@ -52,9 +52,9 @@ The program that almost made me give up is **School Coop Item (Inheritance)** fr
 ## What I Learned in Each Topic
 
 ### Topic 1: Java Basics
-- **What I learned:** I learned how Java code actually runs, and that small symbols matter a lot: the semicolons, commas, and closing parentheses and braces. This is where I started to find code interesting, because I could see that every character has a purpose.
-- **What was hard, and what helped:** Missing or misplaced symbols were my biggest problem, and they caused errors that I couldn't understand at first. The **Fix the Jeepney Code** activity helped the most, because fixing broken code made me read every line carefully.
-- **My best program here:** [Fix the Jeepney Code](01-Java-Basics)
+- **What I learned:** I learned how Java code actually runs, and that small symbols matter a lot: the semicolons, commas, and closing parentheses and braces. In **Variables and Data Types**, I learned how to store different kinds of values, like whole numbers, decimals, and text. This is where I started to find code interesting, because I could see that every character has a purpose.
+- **What was hard, and what helped:** Missing or misplaced symbols were my biggest problem, and they caused errors that I couldn't understand at first. [ADD: the exact Topic 1 activity where this happened, and what helped you fix it.]
+- **My best program here:** [Variables and Data Types](01-Java-Basics)
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to make a program decide and repeat. I used `if-else` in **Grade Classification** to count passes (75 and above) and fails. I used `while` loops in **E-Wallet Program** (a menu that repeats until the user picks 4) and **Savings Goal** (adding weekly savings until the goal is reached). I used `for` loops and nested loops in **Classroom Seat Plan**, **PE Workout Counter**, and **Condo Unit Numbers**, where I also used `continue` to skip Floor 13. In **Turon Sales Tracker**, I used `final` constants and casting to get an accurate average.
