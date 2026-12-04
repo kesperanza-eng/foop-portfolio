@@ -1,8 +1,6 @@
-# foop-portfolio# [Your Full Name]: FOOP Portfolio
-Keziah Jhade Esperanza
+# Keziah Jhade Esperanza: FOOP Portfolio
 
-> One short line about you. Example: Grade 12 Pre-CS learner who likes solving problems with Java.
-Grade 12 pre cs learner whos still adpating and learning wiht java and putting effort wiht java until i cna improve someday
+> Grade 12 Pre-CS learner who is still adapting to Java and keeps putting in the effort to improve.
 
 **School:** Ateneo de Davao University Senior High School
 **Course:** Fundamentals of Object-Oriented Programming (Java)
@@ -12,9 +10,7 @@ Grade 12 pre cs learner whos still adpating and learning wiht java and putting e
 
 ## About Me
 
-Hi! I'm **[your first name]**. In two or three sentences, tell the reader who you are and what you hope to take in college.
-
-HI im keziah im a pre cs student in seniornhgih school im a student whos still lerning code and taking my time to adapt and i hope in colleg i could be able to do code well and i will take computer cience
+Hi! I'm **Keziah**, a Grade 12 Pre-CS learner at Ateneo de Davao University Senior High School. I'm still learning how to code and I'm taking my time to adapt. In college, I hope to take Computer Science and become someone who can write code well.
 
 ---
 
@@ -42,59 +38,50 @@ HI im keziah im a pre cs student in seniornhgih school im a student whos still l
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was all about code or some fun stuff
-Now, programming for me is diffcult since you need to learn and have critical anaylysis of the porblme and for me you ahd to oraiitce cide evrydya so you can imporve or master it by chabce
+Before this strand, I thought programming was just typing code and doing fun, techy stuff.
+Now, programming for me is difficult, because you have to understand the problem and think about it carefully before you write anything. I also learned that you have to practice coding every day. Improvement does not happen by chance, it comes from repeating, making mistakes, and fixing them.
 
 ### The program I'm proudest of
-is the fix the jeepney code from the scaffold tile since this is the fifrst time i really know how code works
-...
+The program I'm proudest of is the **Fix the Jeepney Code** activity from the Scaffold tile. It was the first time I truly understood how code works, because I had to read it line by line, find what was wrong, and fix it myself. That moment showed me that code is not random: every symbol has a job.
 
 ### The program that almost made me give up
-the program that almost made me give up is the school coop item from the inheritance tile becuase it has so any tabs like it has 4 tabs to make the code work and it is really confusing hthat amde me halfway of giivng up and it gave me headache
-...
+The program that almost made me give up is **School Coop Item** from the Inheritance topic ([05-Inheritance](05-Inheritance)). It needs 4 tabs to work together, and it was a different problem from the earlier Coop Item activity because it used inheritance on top of everything else. I was confused about which tab did what and how the classes were connected, and it gave me a headache. I was halfway to giving up. What got me through was going back one tab at a time and asking one question about each: *what does this part store, and what does it do?* In the end, it became the program I'm most proud of finishing in that topic.
 
 ---
 
 ## What I Learned in Each Topic
 
-Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
-
 ### Topic 1: Java Basics
-- **What I learned:** i learn the basics whihc is how the code runs especailly the close parethiss the comma the colon this where it started of how the code is ienresting
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](01-Java-Basics)
+- **What I learned:** I learned how Java code actually runs, and that small symbols matter a lot: the semicolons, commas, and closing parentheses and braces. This is where I started to find code interesting, because I could see that every character has a purpose.
+- **What was hard, and what helped:** Missing or misplaced symbols were my biggest problem, and they caused errors that I couldn't understand at first. The **Fix the Jeepney Code** activity helped the most, because fixing broken code made me read every line carefully.
+- **My best program here:** [Fix the Jeepney Code](01-Java-Basics)
 
 ### Topic 2: Control Structures
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](02-Control-Structures)
+- **What I learned:** I learned how to make a program decide and repeat. I used `if-else` in **Grade Classification** to count passes (75 and above) and fails. I used `while` loops in **E-Wallet Program** (a menu that repeats until the user picks 4) and **Savings Goal** (adding weekly savings until the goal is reached). I used `for` loops and nested loops in **Classroom Seat Plan**, **PE Workout Counter**, and **Condo Unit Numbers**, where I also used `continue` to skip Floor 13. In **Turon Sales Tracker**, I used `final` constants and casting to get an accurate average.
+- **What was hard, and what helped:** Nested loops were the hardest, especially in **Classroom Seat Plan** and **Condo Unit Numbers**, because I had to figure out which loop controls the rows and which controls the columns. Testing with small inputs, such as 3 rows and 4 columns, and comparing the output with what I expected helped me see how the inner loop finishes before the outer loop moves on.
+- **My best program here:** [Turon Sales Tracker](02-Control-Structures/Turon-Sales-Tracker)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **What I learned:** I learned that an array can store many values under one name, and that each value is reached by its index, which starts at 0. In the **Hands-On Activity**, I stored five favorite numbers in an `int[]` array, filled it with a `for` loop using `favoriteNumbers.length`, and printed it back with `Number 1` to `Number 5`.
+- **What was hard, and what helped:** The hard part was remembering that the index starts at 0 but the output should start at 1, so I had to print `i + 1`. Writing the loop condition as `i < favoriteNumbers.length` instead of using a fixed number helped me avoid going past the end of the array.
+- **My best program here:** [Hands-On Activity](03-Methods-and-Arrays/Hands-On-Activity)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **What I learned:** I learned how to build my own class. In **School Coop Item**, `CoopItem` holds the `name`, `price`, and `stock` of an item. It has a constructor that sets those values, getters to read them, and a `setPrice` method that only accepts a price greater than 0. That showed me what encapsulation means: the data is `private`, and the class controls how it can change.
+- **What was hard, and what helped:** Using two files together was hard at first, because I had to understand how the class and the main program connect. Reading `CoopItem.java` first, then looking at how `Esperanza.java` creates the object with `new CoopItem(...)` and calls `showInfo()` before and after the price update, helped me connect the two tabs.
+- **My best program here:** [School Coop Item](04-Classes-and-Objects/School-Coop-Item)
 
 ### Topic 5: Inheritance
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](05-Inheritance)
+- **What I learned:** I learned that a class can build on another class through inheritance, so shared code is written once and reused instead of being copied. This topic also showed me how several classes, each in its own tab, work together as one program. [ADD: one specific thing from your code, such as how you used `extends`, `super`, or overriding.]
+- **What was hard, and what helped:** **School Coop Item** was the hardest activity. It was a different problem from the earlier Coop Item, with 4 tabs and inheritance, and I kept getting lost in how the classes were connected. Reading the tabs one at a time, starting from the main class, helped me follow the flow.
+- **My best program here:** [School Coop Item](05-Inheritance/School-Coop-Item)
 
 ---
 
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
-To be honest before i even explore the pre cs i was faxccinted by the shows i wathc of how developrs do the coding it looks fun but when im the one wh actually do it i start ahving thiughs or wnating another vourse like busniess or even culinary becuse of how complex is code since i dont ahver ant knwolegr before it evne in my shcool before but im determine becuse i know it will be a long jounrey and i trust myself to improve and grow my knowlge in teh future
-...
-
-> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
+To be honest, before I tried Pre-CS, I was fascinated by shows where developers code, and it looked fun. When I actually started doing it myself, I began to doubt my choice and think about other courses like business or culinary, because code is complex and I had no background in it. Even my previous school did not teach it. But I'm still determined. I know it will be a long journey, and I trust myself to improve and grow my knowledge over time. So I'm still planning to take Computer Science, but now I'm more realistic about how much practice it needs.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-my advice for incomging grade 11 is not to dwell on or to doubt yourlsef when doing coed especailly when your maiing msitkaes or ahving a ahrd time becuase not all poeple can go well wiht the code since we have differend mind and speciality of it i want you to keep your own pace as a future develpoer
-...
+Don't dwell on your mistakes and don't doubt yourself, especially when coding feels hard. Not everyone picks up code at the same speed, because everyone has a different mind and different strengths. Keep your own pace, practice a little every day, and remember that every error you fix makes you a better future developer.
