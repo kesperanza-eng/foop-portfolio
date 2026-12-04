@@ -45,7 +45,7 @@ Now, programming for me is difficult, because you have to understand the problem
 The program I'm proudest of is the **Fix the Jeepney Code** activity from the Scaffold tile. It was the first time I truly understood how code works, because I had to read it line by line, find what was wrong, and fix it myself. That moment showed me that code is not random: every symbol has a job.
 
 ### The program that almost made me give up
-The program that almost made me give up is **School Coop Item** from the Inheritance topic ([05-Inheritance](05-Inheritance)). It needs 4 tabs to work together, and it was a different problem from the earlier Coop Item activity because it used inheritance on top of everything else. I was confused about which tab did what and how the classes were connected, and it gave me a headache. I was halfway to giving up. What got me through was going back one tab at a time and asking one question about each: *what does this part store, and what does it do?* In the end, it became the program I'm most proud of finishing in that topic.
+The program that almost made me give up is **School Coop Item (Inheritance)** from Topic 5 ([05-Inheritance](05-Inheritance)). It needs 4 tabs to work together, and it was harder than the School Coop Item from Topic 4 because it added inheritance on top of classes and objects. I was confused about which tab did what and how the classes were connected, and it gave me a headache. I was halfway to giving up. What got me through was going back one tab at a time and asking one question about each: *what does this part store, and what does it do?* In the end, it became the program I'm most proud of finishing in that topic.
 
 ---
 
@@ -73,8 +73,8 @@ The program that almost made me give up is **School Coop Item** from the Inherit
 
 ### Topic 5: Inheritance
 - **What I learned:** I learned that a class can build on another class through inheritance, so shared code is written once and reused instead of being copied. This topic also showed me how several classes, each in its own tab, work together as one program. [ADD: one specific thing from your code, such as how you used `extends`, `super`, or overriding.]
-- **What was hard, and what helped:** **School Coop Item** was the hardest activity. It was a different problem from the earlier Coop Item, with 4 tabs and inheritance, and I kept getting lost in how the classes were connected. Reading the tabs one at a time, starting from the main class, helped me follow the flow.
-- **My best program here:** [School Coop Item](05-Inheritance/School-Coop-Item)
+- **What was hard, and what helped:** **School Coop Item (Inheritance)** was the hardest activity. It was different from the Topic 4 School Coop Item, with 4 tabs and inheritance, and I kept getting lost in how the classes were connected. Reading the tabs one at a time, starting from the main class, helped me follow the flow.
+- **My best program here:** [School Coop Item (Inheritance)](05-Inheritance/School-Coop-Item-Inheritance)
 
 ---
 
