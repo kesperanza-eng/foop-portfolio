@@ -3,7 +3,9 @@
 > Grade 12 Pre-CS learner who is still adapting to Java and keeps putting in the effort to improve.
 
 **School:** Ateneo de Davao University Senior High School
+
 **Course:** Fundamentals of Object-Oriented Programming (Java)
+
 **School Year:** 2026-2027
 
 ---
@@ -52,29 +54,29 @@ The program that almost made me give up is **School Coop Item (Inheritance)** fr
 ## What I Learned in Each Topic
 
 ### Topic 1: Java Basics
-- **What I learned:** I learned how Java code actually runs, and that small symbols matter a lot: the semicolons, commas, and closing parentheses and braces. In **Variables and Data Types**, I learned how to store different kinds of values, like whole numbers, decimals, and text. This is where I started to find code interesting, because I could see that every character has a purpose.
-- **What was hard, and what helped:** Missing or misplaced symbols were my biggest problem, and they caused errors that I couldn't understand at first. [ADD: the exact Topic 1 activity where this happened, and what helped you fix it.]
+- **What I learned:** I learned how Java code actually runs, and that small symbols matter a lot: the semicolons, commas, and closing parentheses and braces. In **Variables and Data Types**, I learned how to store different kinds of values (`String`, `int`, `char`, `double`, `boolean`) and use a `final` constant. In **User Input** and **BMI Check**, I learned how to read values with `Scanner` and format the results with `printf`.
+- **What was hard, and what helped:** [ADD: the exact Topic 1 activity that was hard, such as Org Shirt Order (clearing the leftover Enter with `sc.nextLine()`) or Samal Day Trip Budget (lining up the table with `%-14s%12.2f`), and what helped you.]
 - **My best program here:** [Variables and Data Types](01-Java-Basics)
 
 ### Topic 2: Control Structures
-- **What I learned:** I learned how to make a program decide and repeat. I used `if-else` in **Grade Classification** to count passes (75 and above) and fails. I used `while` loops in **E-Wallet Program** (a menu that repeats until the user picks 4) and **Savings Goal** (adding weekly savings until the goal is reached). I used `for` loops and nested loops in **Classroom Seat Plan**, **PE Workout Counter**, and **Condo Unit Numbers**, where I also used `continue` to skip Floor 13. In **Turon Sales Tracker**, I used `final` constants and casting to get an accurate average.
-- **What was hard, and what helped:** Nested loops were the hardest, especially in **Classroom Seat Plan** and **Condo Unit Numbers**, because I had to figure out which loop controls the rows and which controls the columns. Testing with small inputs, such as 3 rows and 4 columns, and comparing the output with what I expected helped me see how the inner loop finishes before the outer loop moves on.
-- **My best program here:** [Turon Sales Tracker](02-Control-Structures/Turon-Sales-Tracker)
+- **What I learned:** I learned how to make a program decide and repeat. I used `if-else` in **If Pass or Fail**, and `if`, `else if` and `else` in **Fare Discount**, **Report Card Checker** and **Library Fine Checker**. I used a `switch` in **Canteen Meal Order**. For repeating, I used `for` loops in **Daily Step Tracker** and **Turon Sales Tracker**, and `while` loops in **Savings Goal** and **E-Wallet Program** (a menu that repeats until the user picks 4). I used nested loops in **Classroom Seat Plan**, **PE Workout Counter** and **Condo Unit Numbers**, where `continue` skips floor 13.
+- **What was hard, and what helped:** Nested loops were the hardest, especially **Classroom Seat Plan** and **Condo Unit Numbers**, because I had to figure out which loop controls the rows and which controls the units. Testing with small inputs, such as 3 rows and 4 seats, and comparing the output with what I expected helped me see that the inner loop finishes before the outer loop moves on.
+- **My best program here:** Turon Sales Tracker, in [02-Control-Structures](02-Control-Structures)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** I learned that an array can store many values under one name, and that each value is reached by its index, which starts at 0. In the **Hands-On Activity**, I stored five favorite numbers in an `int[]` array, filled it with a `for` loop using `favoriteNumbers.length`, and printed it back with `Number 1` to `Number 5`.
-- **What was hard, and what helped:** The hard part was remembering that the index starts at 0 but the output should start at 1, so I had to print `i + 1`. Writing the loop condition as `i < favoriteNumbers.length` instead of using a fixed number helped me avoid going past the end of the array.
-- **My best program here:** [Hands-On Activity](03-Methods-and-Arrays/Hands-On-Activity)
+- **What I learned:** I learned that an array can store many values under one name, and that each value is reached by its index, which starts at 0. In the **Hands-On Activity**, I stored five favorite numbers in an `int[]` array, filled it with a `for` loop using `favoriteNumbers.length`, and printed it back as `Number 1` to `Number 5`. In **Grade Classification**, I read any number of grades and counted how many pass (75 and above) and how many fail.
+- **What was hard, and what helped:** The hard part of the **Hands-On Activity** was remembering that the index starts at 0 but the output should start at 1, so I had to print `i + 1`. Writing the loop condition as `i < favoriteNumbers.length` instead of using a fixed number helped me avoid going past the end of the array.
+- **My best program here:** Hands-On Activity, in [03-Methods-and-Arrays](03-Methods-and-Arrays)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how to build my own class. In **School Coop Item**, `CoopItem` holds the `name`, `price`, and `stock` of an item. It has a constructor that sets those values, getters to read them, and a `setPrice` method that only accepts a price greater than 0. That showed me what encapsulation means: the data is `private`, and the class controls how it can change.
 - **What was hard, and what helped:** Using two files together was hard at first, because I had to understand how the class and the main program connect. Reading `CoopItem.java` first, then looking at how `Esperanza.java` creates the object with `new CoopItem(...)` and calls `showInfo()` before and after the price update, helped me connect the two tabs.
-- **My best program here:** [School Coop Item](04-Classes-and-Objects/School-Coop-Item)
+- **My best program here:** School Coop Item, in [04-Classes-and-Objects](04-Classes-and-Objects)
 
 ### Topic 5: Inheritance
-- **What I learned:** I learned that a class can build on another class through inheritance, so shared code is written once and reused instead of being copied. This topic also showed me how several classes, each in its own tab, work together as one program. [ADD: one specific thing from your code, such as how you used `extends`, `super`, or overriding.]
-- **What was hard, and what helped:** **School Coop Item (Inheritance)** was the hardest activity. It was different from the Topic 4 School Coop Item, with 4 tabs and inheritance, and I kept getting lost in how the classes were connected. Reading the tabs one at a time, starting from the main class, helped me follow the flow.
-- **My best program here:** [School Coop Item (Inheritance)](05-Inheritance/School-Coop-Item-Inheritance)
+- **What I learned:** I learned that a class can build on another class through inheritance, so shared code is written once and reused instead of being copied. In **School Coop Item (Inheritance)**, `CoopItem` is the parent with the `name` and `price`. `Uniform` and `Book` use `extends CoopItem`, call `super(name, price)` in their constructors, and override `showInfo()` with `super.showInfo()` so the Item and Price lines are not repeated. `Uniform` also checks that the size is S, M, L or XL.
+- **What was hard, and what helped:** **School Coop Item (Inheritance)** was the hardest activity. It was different from the Topic 4 School Coop Item, with 4 tabs and inheritance, and I kept getting lost in how the classes were connected. Reading the tabs one at a time, starting from the parent class `CoopItem`, helped me follow how `Uniform` and `Book` build on it.
+- **My best program here:** School Coop Item (Inheritance), in [05-Inheritance](05-Inheritance)
 
 ---
 
