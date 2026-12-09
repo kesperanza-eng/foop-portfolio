@@ -55,7 +55,7 @@ The program that almost made me give up is **School Coop Item (Inheritance)** fr
 
 ### Topic 1: Java Basics
 - **What I learned:** I learned how Java code actually runs, and that small symbols matter a lot: the semicolons, commas, and closing parentheses and braces. In **Variables and Data Types**, I learned how to store different kinds of values (`String`, `int`, `char`, `double`, `boolean`) and use a `final` constant. In **User Input** and **BMI Check**, I learned how to read values with `Scanner` and format the results with `printf`.
-- **What was hard, and what helped:** [ADD: the exact Topic 1 activity that was hard, such as Org Shirt Order (clearing the leftover Enter with `sc.nextLine()`) or Samal Day Trip Budget (lining up the table with `%-14s%12.2f`), and what helped you.]
+- **What was hard, and what helped:** **Org Shirt Order (Med)** was the hardest, because the program skipped my name input. The number of shirts is read before the name, and the leftover Enter was being read as the name. Adding `sc.nextLine()` after reading the number cleared the leftover Enter and fixed it.
 - **My best program here:** [Variables and Data Types](01-Java-Basics)
 
 ### Topic 2: Control Structures
